@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37314.3 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SingletonLib", "SingletonLib\SingletonLib.csproj", "{0F1AC4A0-2A53-4DF0-A1F5-10CD8698D046}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SingletonApp", "SingletonApp\SingletonApp.csproj", "{8BB74189-17EC-416F-8516-7FEE101F9A67}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0F1AC4A0-2A53-4DF0-A1F5-10CD8698D046}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0F1AC4A0-2A53-4DF0-A1F5-10CD8698D046}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0F1AC4A0-2A53-4DF0-A1F5-10CD8698D046}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0F1AC4A0-2A53-4DF0-A1F5-10CD8698D046}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8BB74189-17EC-416F-8516-7FEE101F9A67}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8BB74189-17EC-416F-8516-7FEE101F9A67}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8BB74189-17EC-416F-8516-7FEE101F9A67}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8BB74189-17EC-416F-8516-7FEE101F9A67}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {78C61B32-8AE3-464C-AC73-2148158D7CF4}
+	EndGlobalSection
+EndGlobal
